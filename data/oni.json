@@ -6450,7 +6450,7 @@
     {
       "season": "ASO",
       "year": 2026,
-      "oni": 2.46,
+      "oni": 2.51,
       "start": "2026-08-01",
       "end": "2026-10-31"
     }
@@ -6839,7 +6839,7 @@
       "start": "2026-04-01",
       "end": "2026-10-31",
       "duration_seasons": 5,
-      "peak_oni": 2.46,
+      "peak_oni": 2.51,
       "peak_season": "ASO 2026",
       "strength": "very_strong"
     }
@@ -6958,9 +6958,9 @@
       "strong_or_greater": 2,
       "episode_count": 4,
       "strong_or_greater_share": 0.5,
-      "max_abs_peak_oni": 2.46,
-      "mean_abs_peak_oni": 1.62,
-      "max_peak_oni": 2.46,
+      "max_abs_peak_oni": 2.51,
+      "mean_abs_peak_oni": 1.63,
+      "max_peak_oni": 2.51,
       "max_peak_phase": "el_nino",
       "very_strong_count": 1,
       "is_partial": true
